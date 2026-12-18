@@ -18,7 +18,6 @@ I enjoy building tools that remove clutter and make things nicer to use, on the 
 * **[CleanTwitch](https://github.com/OD728/CleanTwitch)** and **[STwitchT](https://github.com/OD728/STwitchT)**: Less clutter and tidier stream titles on Twitch.
 * **[YouTube Userscripts](https://github.com/OD728/youtube-userscripts)**: Default speed and 1440p, auto-pause, a 5-per-row grid, no Shorts or clutter, and creator country flags.
 * **[Firefox Compact](https://github.com/OD728/FirefoxCompact)**: Compact tabs and an address bar that hides until you need it.
-* **[Streamable Dark](https://github.com/OD728/StreamableDark)**: A dark theme for streamable.com.
 * **[Startpage](https://github.com/OD728/startge)**: A dark cyberpunk browser startpage with vi and amoled themes.
 * **[Colorschemes](https://od728.github.io/Colorschemes/)**: Dracula, Gruvbox, Catppuccin, Rosé Pine and more, with copyable hex codes.
 * **Web Development**: Building and maintaining my personal domain **[itmeron.de](https://itmeron.de/)**.
