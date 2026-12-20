@@ -7,12 +7,7 @@ I enjoy building tools that remove clutter and make things nicer to use, on the 
 ---
 
 ### WoW: Forever addons
-* **[Warlock Flyout](https://github.com/OD728/WarlockFlyout)**: One button for your warlock: every demon on left-click, Ritual of Summoning and your stones on right-click.
-* **[Tidy Roll](https://github.com/OD728/TidyRoll)**: Clean, compact loot roll bars showing who picked what, and the winner.
-* **[Skill-Up Colors](https://github.com/OD728/SkillUpColors)**: Colors recipe names orange, yellow or green by skill-up chance.
-* **[Cooldown Skin](https://github.com/OD728/CooldownSkin)**: A cleaner look for the game's Cooldown Manager.
-* **[XP Rail](https://github.com/OD728/XPRail)**: A movable XP / reputation bar with rested and quest XP.
-* **[Haversack](https://github.com/OD728/Haversack)**: All your bags in one small window, sorted into a few categories.
+* **[My addons on CurseForge](https://www.curseforge.com/members/ron/projects)**: Small quality-of-life addons for WoW: Forever, like a warlock demon flyout, tidy loot rolls, skill-up colors and a combined bag window.
 
 ### Web
 * **[CleanTwitch](https://github.com/OD728/CleanTwitch)** and **[STwitchT](https://github.com/OD728/STwitchT)**: Less clutter and tidier stream titles on Twitch.
