@@ -9,6 +9,9 @@ I enjoy building tools that remove clutter and make things nicer to use, on the 
 ### WoW: Forever addons
 * **[My addons on CurseForge](https://www.curseforge.com/members/ron/projects)**: Small quality-of-life addons for WoW: Forever, like a warlock demon flyout, tidy loot rolls, skill-up colors and a combined bag window.
 
+### Games
+* **[Mosstide](https://github.com/OD728/Mosstide)**: A calm desktop aquarium for Windows with a freshwater and a saltwater tank, growing real plants, corals and animals.
+
 ### Web
 * **[CleanTwitch](https://github.com/OD728/CleanTwitch)** and **[STwitchT](https://github.com/OD728/STwitchT)**: Less clutter and tidier stream titles on Twitch.
 * **[YouTube Userscripts](https://github.com/OD728/youtube-userscripts)**: Default speed and 1440p, auto-pause, a 5-per-row grid, no Shorts or clutter, and creator country flags.
